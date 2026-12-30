@@ -59,12 +59,16 @@ PROCEDURE
  Type your code in New Editor 
  Save the file 
 # TABULATION
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/9b27b794-3a36-490c-a686-b453d37e3df3" />
 
 # CALCULATION
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/de60f950-acbd-4f3a-9c5e-6b6ccc0134c5" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/4374a84a-bae1-45e5-b1ee-6c764988309b" />
 
 # MODEL GRAPH 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/513ad805-cf8d-4210-8801-eb41239f80be" />
 
 # RESULT
-
+Thus the Generation and detection of Amplitude Modulation (AM) using SCILAB is verified.
 
 
